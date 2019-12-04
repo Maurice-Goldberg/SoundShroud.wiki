@@ -1,3 +1,4 @@
+```javascript
 {
   entities: {
     tracks: {
@@ -106,3 +107,4 @@
   },
   session: { currentUserId: 2 }
 }
+```
