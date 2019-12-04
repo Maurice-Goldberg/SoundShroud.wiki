@@ -104,7 +104,8 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    trackForm: ["Track title cannot be blank"]
+    trackForm: ["Track title cannot be blank"],
+    newUserForm: ["Account name cannot be blank"]
   },
   session: { currentUserId: 2 }
 }
