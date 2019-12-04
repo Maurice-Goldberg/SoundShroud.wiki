@@ -6,47 +6,47 @@
         id: 1,
         private: false,
         title: "Hear Me Calling",
-        file_name: "hear_me_calling.wav",
-        author_id: 1
+        filename: "hear_me_calling.wav",
+        authorId: 1
       },
       2: {
         id: 2,
         private: false,
         title: "Lucid Dreams",
         filename: "lucid_dreams.wav",
-        author_id: 1
+        authorId: 1
       },
       3: {
         id: 3,
         private: true,
         title: "Dark Cartoon",
         filename: "dark_cartoon_mix1.wav",
-        author_id: 2
+        authorId: 2
       },
       4: {
         id: 4,
         private: false,
         title: "Painted Memory",
         filename: "painted_memory.wav",
-        author_id: 3
+        authorId: 3
       }
     },
     users: {
       1: {
         id: 1,
-        account_name: "Juice WRLD",
+        accountName: "Juice WRLD",
         email: "juicewrld@atlanticrecords.com",
         authoredTrackIds: [1, 2]
       },
       2: {
         id: 2,
-        account_name: "Sunspeaker",
+        accountName: "Sunspeaker",
         email: "maurice.g.marion@gmail.com",
         authoredTrackIds: [3]
       },
       3: {
         id: 3,
-        account_name: "Purr",
+        accountName: "Purr",
         email: "jackandelizaband@gmail.com",
         authoredTrackIds: [4]
       }
