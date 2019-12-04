@@ -16,6 +16,7 @@
 ## Tracks:
 * id
 * private
+* title
 * filename
 * author_id
 * created_at
@@ -48,7 +49,8 @@
 
 ## Follows:
 * id
-* user_id
+* follower_id
+* followed_id
 * created_at
 * updated_at
     * _user_id references users_
