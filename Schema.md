@@ -53,5 +53,7 @@
 * followed_id
 * created_at
 * updated_at
-    * _user_id references users_
-    * _index on user_id_
+    * _follower_id references users_
+    * _index on follower_id_
+    * _followed_id references users_
+    * _index on followed_id_
