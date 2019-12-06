@@ -13,10 +13,8 @@
 - /signup (modal)
   - SessionForm
 - /discover
-  - PlaylistIndex (contains playlists of playlists and playlists of tracks)
-    - PlaylistIndexItem
-      - PlaylistIndexItem
-      - TrackIndexItem
+  - TrackIndex
+    - TrackIndexItem
 - /users/:userId
   - ProfileComponent
     - ProfileNavComponent
@@ -30,6 +28,13 @@
   - CommentForm
 - /tracks/:trackId/edit
   - TrackForm (modal)
+
+## Bonus frontend routes
+- /discover
+  - PlaylistIndex (contains playlists of playlists and playlists of tracks)
+    - PlaylistIndexItem
+      - PlaylistIndexItem
+      - TrackIndexItem
 - /playlists/:playlistId/new
   - PlaylistForm (modal)
 - /playlists/:playlistId
