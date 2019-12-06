@@ -63,7 +63,7 @@
     * _playlist_id references playlists_
     * _index on playlist_id_
 
-# Additional bonus features (not included in sample state or routes at the moment)
+# Additional bonus features
 
 ## Reposts:
 * id
