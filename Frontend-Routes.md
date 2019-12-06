@@ -30,3 +30,10 @@
   - CommentForm
 - /tracks/:trackId/edit
   - TrackForm (modal)
+- /playlists/:playlistId/new
+  - PlaylistForm (modal)
+- /playlists/:playlistId
+  - PlaylistShow
+  - CommentForm
+- /playlists/:playlistId/edit
+  - PlaylistForm (modal)
