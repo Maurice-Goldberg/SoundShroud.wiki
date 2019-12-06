@@ -27,5 +27,6 @@
   - TrackForm (modal)
 - /tracks/:trackId
   - TrackShow
+  - CommentForm
 - /tracks/:trackId/edit
-  - TrackEdit (modal)
+  - TrackForm (modal)
