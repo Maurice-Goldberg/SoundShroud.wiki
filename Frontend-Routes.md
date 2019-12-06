@@ -13,8 +13,9 @@
 - /signup (modal)
   - SessionForm
 - /discover
-  - TrackIndex
-    - TrackIndexItem
+  - PlaylistIndex
+    - PlaylistIndexItem
+      - TrackIndexItem
 - /users/:userId
   - ProfileComponent
   - TrackIndex
