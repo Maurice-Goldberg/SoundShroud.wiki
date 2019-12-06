@@ -24,6 +24,16 @@
     * _author_id references users_
     * _index on author_id_
 
+## Playlists:
+* id
+* curator_id
+* track_id
+* created_at
+* updated_at
+    * _curator_id references users_
+    * _index on curator_id_
+    * _track_id references tracks_
+    * _index on track_id_
 
 ## Likes:
 * id
