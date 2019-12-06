@@ -6,19 +6,22 @@
         id: 1,
         accountName: "Juice WRLD",
         email: "juicewrld@atlanticrecords.com",
-        authoredTrackIds: [1, 2]
+        authoredTrackIds: [1, 2],
+        authoredCommentIds: [1]
       },
       2: {
         id: 2,
         accountName: "Sunspeaker",
         email: "maurice.g.marion@gmail.com",
-        authoredTrackIds: [3]
+        authoredTrackIds: [3],
+        authoredCommentIds: [2]
       },
       3: {
         id: 3,
         accountName: "Purr",
         email: "jackandelizaband@gmail.com",
-        authoredTrackIds: [4]
+        authoredTrackIds: [4],
+        authoredCommentIds: [3]
       }
     },
     tracks: {
@@ -27,28 +30,32 @@
         private: false,
         title: "Hear Me Calling",
         filename: "hear_me_calling.wav",
-        authorId: 1
+        authorId: 1,
+        commentIds: [2]
       },
       2: {
         id: 2,
         private: false,
         title: "Lucid Dreams",
         filename: "lucid_dreams.wav",
-        authorId: 1
+        authorId: 1,
+        commentIds: []
       },
       3: {
         id: 3,
         private: true,
         title: "Dark Cartoon",
         filename: "dark_cartoon_mix1.wav",
-        authorId: 2
+        authorId: 2,
+        commentIds: [3]
       },
       4: {
         id: 4,
         private: false,
         title: "Painted Memory",
         filename: "painted_memory.wav",
-        authorId: 3
+        authorId: 3,
+        commentIds: []
       }
     },
     trackComments: {
@@ -113,13 +120,15 @@
         id: 1,
         title: "Juice WRLD's Hot Viral Jams",
         curatorId: 1,
-        blurb: "These are some of my most viral, catchy tracks! I hope you enjoy!"
+        blurb: "These are some of my most viral, catchy tracks! I hope you enjoy!",
+        commentIds: []
       },
       2: {
         id: 1,
         title: "Slick new indie pop",
         curatorId: 2,
-        blurb: "Some of the coolest, chillest tracks from up and coming artists."
+        blurb: "Some of the coolest, chillest tracks from up and coming artists.",
+        commentIds: []
       }
     },
     playlistLikes: {
