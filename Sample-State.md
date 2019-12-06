@@ -51,14 +51,24 @@
         authorId: 3
       }
     },
-    playlists: {
+    comments: {
       1: {
-        reposterId: 2,
-        trackId: 1
+         id: 1,
+         author_id: 1,
+         track_id: 3,
+         body: "This track is great!"
       },
       2: {
-        reposterId: 3,
-        trackId: 3
+        id: 2,
+        author_id: 2,
+        track_id: 1,
+        body: "The hook on this song is incredible."
+      },
+      3: {
+        id: 3,
+        author_id: 3,
+        track_id: 3,
+        body: "I really liked this one!"
       }
     },
     trackLikes: {
@@ -81,30 +91,6 @@
       5: {
         likerId: 3,
         trackId: 3,
-      }
-    },
-    trackReposts: {
-      1: {
-        reposterId: 2,
-        trackId: 1
-      },
-      2: {
-        reposterId: 3,
-        trackId: 3
-      }
-    },
-    follows: {
-      1: {
-        followerId: 2,
-        followedId: 1
-      },
-      2: {
-        followerId: 3,
-        followedId: 2
-      },
-      3: {
-        followerId: 2,
-        followedId: 3
       }
     }
   },
