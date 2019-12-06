@@ -15,7 +15,7 @@
 
 ## Tracks:
 * id
-* private
+* private (boolean)
 * title
 * filename
 * author_id
