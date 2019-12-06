@@ -19,6 +19,8 @@
       - TrackIndexItem
 - /users/:userId
   - ProfileComponent
+    - ProfileNavComponent
+    - ProfileInfoComponent
   - TrackIndex
     - TrackIndexItem
 - /tracks/new
