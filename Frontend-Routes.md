@@ -5,8 +5,8 @@
     - Main content
     - Play controls footer panel
 
-``javascript
 ## Routes
+```javascript
 - /
   - Splash
 - /signin (modal)
@@ -28,4 +28,4 @@
   - TrackShow
 - /tracks/:trackId/edit
   - TrackEdit (modal)
-``
+```
