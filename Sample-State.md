@@ -51,7 +51,7 @@
         authorId: 3
       }
     },
-    comments: {
+    trackComments: {
       1: {
          id: 1,
          author_id: 1,
@@ -91,6 +91,36 @@
       5: {
         likerId: 3,
         trackId: 3,
+      }
+    },
+    playlists: {
+      1: {
+        id: 1,
+        title: "Juice WRLD's Hot Viral Jams",
+        curatorId: 1,
+        blurb: "These are some of my most viral, catchy tracks! I hope you enjoy!"
+      },
+      2: {
+        id: 1,
+        title: "Slick new indie pop",
+        curatorId: 2,
+        blurb: "Some of the coolest, chillest tracks from up and coming artists."
+      }
+    },
+    playlistLikes: {
+      1: {
+
+      },
+      2: {
+
+      }
+    },
+    playlistComments: {
+      1: {
+
+      },
+      2: {
+
       }
     }
   },
