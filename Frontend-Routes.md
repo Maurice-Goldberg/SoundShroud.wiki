@@ -13,9 +13,10 @@
 - /signup (modal)
   - SessionForm
 - /discover
-  - PlaylistIndex (playlists of playlists and playlists of tracks)
+  - PlaylistIndex (contains playlists of playlists and playlists of tracks)
     - PlaylistIndexItem
-    - TrackIndexItem
+      - PlaylistIndexItem
+      - TrackIndexItem
 - /users/:userId
   - ProfileComponent
   - TrackIndex
