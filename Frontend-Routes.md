@@ -29,7 +29,7 @@
 - /tracks/:trackId/edit
   - TrackForm (modal)
 
-## Bonus frontend routes
+## Bonus Routes
 - /discover
   - PlaylistIndex (contains playlists of playlists and playlists of tracks)
     - PlaylistIndexItem
