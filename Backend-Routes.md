@@ -11,7 +11,7 @@
 - DELETE /api/session - sign out
 
 ## tracks
-- GET /api/tracks - returns tracks (based on data/params via user specifications)
+- GET /api/tracks - returns tracks (based on params via user specifications)
 - GET /api/tracks/:id - returns track
 - POST /api/tracks - creates a track
 - PATCH /api/tracks/:id - edit a track
