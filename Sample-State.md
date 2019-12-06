@@ -1,6 +1,26 @@
 ```javascript
 {
   entities: {
+    users: {
+      1: {
+        id: 1,
+        accountName: "Juice WRLD",
+        email: "juicewrld@atlanticrecords.com",
+        authoredTrackIds: [1, 2]
+      },
+      2: {
+        id: 2,
+        accountName: "Sunspeaker",
+        email: "maurice.g.marion@gmail.com",
+        authoredTrackIds: [3]
+      },
+      3: {
+        id: 3,
+        accountName: "Purr",
+        email: "jackandelizaband@gmail.com",
+        authoredTrackIds: [4]
+      }
+    },
     tracks: {
       1: {
         id: 1,
@@ -31,24 +51,14 @@
         authorId: 3
       }
     },
-    users: {
+    playlists: {
       1: {
-        id: 1,
-        accountName: "Juice WRLD",
-        email: "juicewrld@atlanticrecords.com",
-        authoredTrackIds: [1, 2]
+        reposterId: 2,
+        trackId: 1
       },
       2: {
-        id: 2,
-        accountName: "Sunspeaker",
-        email: "maurice.g.marion@gmail.com",
-        authoredTrackIds: [3]
-      },
-      3: {
-        id: 3,
-        accountName: "Purr",
-        email: "jackandelizaband@gmail.com",
-        authoredTrackIds: [4]
+        reposterId: 3,
+        trackId: 3
       }
     },
     trackLikes: {
