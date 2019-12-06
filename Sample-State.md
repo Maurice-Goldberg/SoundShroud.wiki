@@ -70,7 +70,22 @@
         track_id: 3,
         body: "I really liked this one!"
       }
-    },
+    }
+  },
+  ui: {
+    loading: true/false,
+    trackPlaying: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    trackForm: ["Track title cannot be blank"]
+  },
+  session: { currentUserId: 2 }
+}
+```
+
+## Bonus sample state (within entities)
+```javascript
     trackLikes: {
       1: {
         likerId: 1,
@@ -123,15 +138,4 @@
 
       }
     }
-  },
-  ui: {
-    loading: true/false,
-    trackPlaying: true/false
-  },
-  errors: {
-    login: ["Incorrect username/password combination"],
-    trackForm: ["Track title cannot be blank"]
-  },
-  session: { currentUserId: 2 }
-}
 ```
