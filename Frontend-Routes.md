@@ -19,6 +19,8 @@
   - ProfileComponent
     - ProfileNavComponent
     - ProfileInfoComponent
+      - CommentIndex
+        - CommentIndexItem
   - TrackIndex
     - TrackIndexItem
 - /tracks/new
