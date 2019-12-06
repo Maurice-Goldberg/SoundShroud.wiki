@@ -25,6 +25,8 @@
   - TrackForm (modal)
 - /tracks/:trackId
   - TrackShow
+  - CommentIndex
+    - CommentIndexItem
   - CommentForm
 - /tracks/:trackId/edit
   - TrackForm (modal)
@@ -39,6 +41,8 @@
   - PlaylistForm (modal)
 - /playlists/:playlistId
   - PlaylistShow
+  - CommentIndex
+    - CommentIndexItem
   - CommentForm
 - /playlists/:playlistId/edit
   - PlaylistForm (modal)
