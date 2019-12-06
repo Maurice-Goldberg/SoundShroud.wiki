@@ -25,6 +25,20 @@
     * _author_id references users_
     * _index on author_id_
 
+## Comments:
+* id
+* author_id
+* track_id
+* body
+* created_at
+* updated_at
+    * _author_id references users_
+    * _index on author_id_
+    * _track_id references tracks_
+    * _index on track_id_ 
+
+# Bonus features
+
 ## Playlists:
 * id
 * title
@@ -50,20 +64,6 @@
     * _index on track_id_
     * _playlist_id references playlists_
     * _index on playlist_id_
-
-## Comments:
-* id
-* author_id
-* track_id
-* body
-* created_at
-* updated_at
-    * _author_id references users_
-    * _index on author_id_
-    * _track_id references tracks_
-    * _index on track_id_ 
-
-# Bonus features
 
 ## Reposts:
 * id
