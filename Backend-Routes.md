@@ -8,6 +8,8 @@
 
 ## tracks
 
+# Bonus API Endpoints
+
 ## playlists
 
 ## likes
