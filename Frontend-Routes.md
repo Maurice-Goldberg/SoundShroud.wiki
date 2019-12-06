@@ -13,7 +13,12 @@
 - /signup (modal)
   - SessionForm
 - /discover
+  - TrackIndex
+    - TrackIndexItem
 - /users/:userId
+  - ProfileComponent
+  - TrackIndex
+    - TrackIndexItem
 - /tracks/new
 - /tracks/:trackId
 - /tracks/:trackId/edit
