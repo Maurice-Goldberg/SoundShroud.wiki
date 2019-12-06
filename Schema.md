@@ -70,6 +70,12 @@
 * author_id
 * track_id
 * body
+* created_at
+* updated_at
+    * _author_id references users_
+    * _index on author_id_
+    * _track_id references tracks_
+    * _index on track_id_ 
 
 ## Follows:
 * id
