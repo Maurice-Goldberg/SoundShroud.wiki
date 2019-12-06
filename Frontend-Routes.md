@@ -21,5 +21,8 @@
   - TrackIndex
     - TrackIndexItem
 - /tracks/new
+  - TrackForm (modal)
 - /tracks/:trackId
+  - TrackShow
 - /tracks/:trackId/edit
+  - TrackEdit (modal)
