@@ -17,6 +17,7 @@
 * id
 * private (boolean)
 * title
+* description
 * filename
 * author_id
 * created_at
@@ -28,7 +29,7 @@
 * id
 * title
 * curator_id
-* track_id
+* blurb
 * created_at
 * updated_at
     * _curator_id references users_
@@ -65,7 +66,10 @@
     * _index on playlist_id_
 
 ## Comments:
-
+* id
+* author_id
+* track_id
+* body
 
 ## Follows:
 * id
