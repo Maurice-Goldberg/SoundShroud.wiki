@@ -26,6 +26,7 @@
 
 ## Playlists:
 * id
+* title
 * curator_id
 * track_id
 * created_at
