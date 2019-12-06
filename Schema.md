@@ -37,6 +37,7 @@
     * _track_id references tracks_
     * _index on track_id_ 
 
+# Additional bonus features
 ## Playlists:
 * id
 * title
@@ -62,8 +63,6 @@
     * _index on track_id_
     * _playlist_id references playlists_
     * _index on playlist_id_
-
-# Additional bonus features
 
 ## Reposts:
 * id
