@@ -1,5 +1,5 @@
 * Root
-** App
-*** Navbar
-*** Main content
-*** Play controls footer panel
+* * App
+* * * Navbar
+* * * Main content
+* * * Play controls footer panel
