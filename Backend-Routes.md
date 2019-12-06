@@ -17,6 +17,13 @@
 - PATCH /api/tracks/:id - edit a track
 - DELETE /api/tracks/:id - remove a track
 
+## comments
+- GET /api/tracks/:trackId/comments - returns comments
+- GET /api/tracks/:trackId/comments/:commentsId - returns comment
+- POST /api/tracks/:trackId/comments - create a comment
+- PATCH /api/tracks/:trackId/comments/:id - edit a comment
+- DELETE /api/tracks/:trackId/comments/:id - remove a comment
+
 # Bonus API Endpoints
 
 ## playlists
