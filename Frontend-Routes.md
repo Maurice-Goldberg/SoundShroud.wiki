@@ -1,6 +1,9 @@
 ## Components
-* Root
-* * App
-* * * Navbar
-* * * Main content
-* * * Play controls footer panel
+- Root
+  - App
+    - Navbar
+    - Main content
+    - Play controls footer panel
+
+## Routes
+
