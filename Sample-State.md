@@ -81,7 +81,11 @@
   },
   ui: {
     loading: true/false,
-    trackPlaying: 1
+    trackPlaying: {
+      track_id: 1,
+      paused: false,
+      timeElapsed: 400
+    } 
   },
   errors: {
     login: ["Incorrect username/password combination"],
