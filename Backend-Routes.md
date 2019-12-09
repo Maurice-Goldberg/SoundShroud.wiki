@@ -3,7 +3,7 @@
 
 # API Endpoints
 ## users
-- GET /api/users - retrieves the user info of tracks (public only) and comments for the User Search feature
+- GET /api/users/:id - retrieves the user info for show (profile) page
 - POST /api/users - sign up
 - PATCH /api/users/:id - edits a user's info
 
