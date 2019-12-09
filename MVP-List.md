@@ -33,18 +33,31 @@ SoundShroud is a dark mode clone of the popular online audio distribution platfo
   * skip forward
   * skip backward
   * loop track
-  * Bonus features:
-    * Waveform visualization of track's audio signal 
+  * Bonus feature:
     * Shuffle tracks
 
 * Continuous streaming via footer audio bar
 
+* Audio player UI
+  * Album picture
+  * Bonus feature:
+    * Waveform visualization of track's audio signal 
+
 ## 5. Profile page
+* User bio
+* User profile picture
+* Icons linking to social media
+* Bonus features:
+  * Ability to follow other user's from their profile page
+  * Shows a list of user's followers
+  * Shows a list user's recent comments
+  * Shows a list of user's recent likes
 
 ## 6. Comments
+* User can comment on tracks if logged in
+* User can respond to another user's comment
 
 ## 7. Production README
-
 
 ## Bonus features
 
