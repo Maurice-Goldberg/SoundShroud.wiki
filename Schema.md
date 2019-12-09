@@ -1,29 +1,30 @@
 # Database Schema
 
 ## Users:
-| Column name     | Data type | Constraints      |
+| Column name     | Data type | Details          |
 |-----------------|-----------|------------------|
 | id              | integer   | not null         |
 | account_name    | string    | not null, unique |
+| email           | string    | not null, unique |
 | password_digest | string    | not null         |
 | session_token   | string    | not null, unique |
 | created_at      | datetime  | not null         |
 | updated_at      | datetime  | not null         |
-| email           | string    | not null, unique |
 * _index on account_name, unique: true_
 * _index on email, unique: true_
 * _index on session_token, unique: true_
 
 
 ## Tracks:
-* id
-* private (boolean)
-* title
-* description
-* filename
-* author_id
-* created_at
-* updated_at
+| Column name | Data type | Constraints      |
+|-------------|-----------|------------------|
+| id          | integer   | not null         |
+| private     | boolean   | not null         |
+| title       | string    | not null         |
+| account_id  | integer   | not null, unique |
+| description | string    |                  |
+| created_at  | datetime  | not null         |
+| updated_at  | datetime  | not null         |
     * _author_id references users_
     * _index on author_id_
 
