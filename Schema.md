@@ -1,16 +1,18 @@
 # Database Schema
 
 ## Users:
-* id
-* account_name
-* email
-* password_digest
-* session_token
-* created_at
-* updated_at
-    * _index on account_name, unique: true_
-    * _index on email, unique: true_
-    * _index on session_token, unique: true_
+| Column name     | Data type | Constraints      |
+|-----------------|-----------|------------------|
+| id              | integer   | not null         |
+| account_name    | string    | not null, unique |
+| password_digest | string    | not null         |
+| session_token   | string    | not null, unique |
+| created_at      | datetime  | not null         |
+| updated_at      | datetime  | not null         |
+| email           | string    | not null, unique |
+* _index on account_name, unique: true_
+* _index on email, unique: true_
+* _index on session_token, unique: true_
 
 
 ## Tracks:
