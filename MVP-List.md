@@ -2,15 +2,15 @@
 
 SoundShroud is a dark mode clone of the popular online audio distribution platform SoundCloud.
 
-## 1. Hosting on Heroku
+## 1. Hosting on Heroku (1 day)
 
-## 2. Creating a new account, logging in, demo log-in capability
+## 2. Creating a new account, logging in, demo log-in capability (2 days)
 * Users can log in and log out
 * Users can create a new account
 * Users can use a demo log-in in order to quickly try out the site without creating a new account
 * Users are unable to upload tracks or comment on tracks without being logged in
 
-## 3. Track CRUD
+## 3. Track CRUD (2 days)
 * Create:
   * User can upload songs to their profile
 
@@ -25,7 +25,7 @@ SoundShroud is a dark mode clone of the popular online audio distribution platfo
 * Delete:
   * User can remove track (from their profile and from the site in general)
 
-## 4. Audio-streaming capability
+## 4. Audio-streaming capability (2 days)
 * Audio player with the following capabilities:
   * play
   * pause
@@ -43,7 +43,7 @@ SoundShroud is a dark mode clone of the popular online audio distribution platfo
   * Bonus feature:
     * Waveform visualization of track's audio signal 
 
-## 5. Profile page
+## 5. Profile page (1 day)
 * User bio
 * User profile picture
 * Icons linking to social media
@@ -53,7 +53,7 @@ SoundShroud is a dark mode clone of the popular online audio distribution platfo
   * Shows a list user's recent comments
   * Shows a list of user's recent likes
 
-## 6. Comments
+## 6. Comments (1 day)
 * User can comment on tracks if logged in
 * User can respond to another user's comment
 
