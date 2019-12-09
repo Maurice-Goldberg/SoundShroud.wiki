@@ -20,7 +20,7 @@
 |-------------|-----------|------------------|
 | id          | integer   | not null         |
 | private     | boolean   | not null         |
-| title       | string    | not null         |
+| title       | string    | not null, unique |
 | account_id  | integer   | not null, unique |
 | description | string    |                  |
 | created_at  | datetime  | not null         |
