@@ -25,20 +25,23 @@
 | description | string    |                  |
 | created_at  | datetime  | not null         |
 | updated_at  | datetime  | not null         |
-    * _author_id references users_
-    * _index on author_id_
+* _author_id references users_
+* _index on author_id_
 
 ## Comments:
-* id
-* author_id
-* track_id
-* body
-* created_at
-* updated_at
-    * _author_id references users_
-    * _index on author_id_
-    * _track_id references tracks_
-    * _index on track_id_ 
+| Column name | Data type | Constraints      |
+|-------------|-----------|------------------|
+| id          | integer   | not null         |
+| private     | boolean   | not null         |
+| title       | string    | not null         |
+| description | string    |                  |
+| created_at  | datetime  | not null         |
+| updated_at  | datetime  | not null         |
+| account_id  | integer   | not null, unique |
+* _author_id references users_
+* _index on author_id_
+* _track_id references tracks_
+* _index on track_id_ 
 
 # Additional bonus features
 ## Playlists:
