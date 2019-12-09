@@ -81,7 +81,7 @@
   },
   ui: {
     loading: true/false,
-    trackPlaying: true/false
+    trackPlaying: 1
   },
   errors: {
     login: ["Incorrect username/password combination"],
