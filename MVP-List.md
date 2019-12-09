@@ -56,7 +56,7 @@ SoundShroud is a dark mode clone of the popular online audio distribution platfo
 ## 6. Comments (1 day)
 * User can comment on tracks if logged in
 * User can respond to another user's comment
-* User can delete their own comment
+* User can delete their own comments
 
 ## 7. Production README
 
