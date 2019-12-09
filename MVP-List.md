@@ -12,30 +12,30 @@ SoundShroud is a dark mode clone of the popular online audio distribution platfo
 
 ## 3. Track CRUD
 * Create:
-* * User can upload songs to their profile
+  * User can upload songs to their profile
 
 * Read:
-* * Track is displayed on track's show page
-* * Tracks are displayed on index page
-* * Tracks are displayed on profile pages
+  * Track is displayed on track's show page
+  * Tracks are displayed on index page
+  * Tracks are displayed on profile pages
 
 * Update:
-* * User can edit track information
+  * User can edit track information
 
 * Delete:
-* * User can remove track (from their profile and from the site in general)
+  * User can remove track (from their profile and from the site in general)
 
 ## 4. Audio-streaming capability
 * Audio player with the following capabilities:
-* * play
-* * pause
-* * scrolling
-* * skip forward
-* * skip backward
-* * loop track
-* * Bonus features:
-* * * Waveform visualization of track's audio signal 
-* * * Shuffle tracks
+  * play
+  * pause
+  * scrolling
+  * skip forward
+  * skip backward
+  * loop track
+  * Bonus features:
+    * Waveform visualization of track's audio signal 
+    * Shuffle tracks
 
 * Continuous streaming via footer audio bar
 
