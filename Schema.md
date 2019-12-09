@@ -32,12 +32,12 @@
 | Column name | Data type | Constraints      |
 |-------------|-----------|------------------|
 | id          | integer   | not null         |
-| private     | boolean   | not null         |
-| title       | string    | not null         |
-| description | string    |                  |
+| body        | string    | not null         |
+| author_id   | integer   | not null, unique |
+| track_id    | integer   | not null, unique |
 | created_at  | datetime  | not null         |
 | updated_at  | datetime  | not null         |
-| account_id  | integer   | not null, unique |
+
 * _author_id references users_
 * _index on author_id_
 * _track_id references tracks_
