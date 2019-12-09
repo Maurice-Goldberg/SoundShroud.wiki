@@ -5,6 +5,7 @@
 ## users
 - GET /api/users - retrieves the user info of tracks (public only) and comments for the User Search feature
 - POST /api/users - sign up
+- PATCH /api/users/:id - edits a user's info
 
 ## session
 - POST /api/session - sign in
