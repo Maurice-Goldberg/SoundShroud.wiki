@@ -8,10 +8,21 @@ SoundShroud is a dark mode clone of the popular online audio distribution platfo
 
 ## 3. Tracks
 
-## 4. Likes
+## 4. Audio-streaming capability
 
-## 5. Audio-streaming capability and profile page
+## 5. Profile page
 
-## 6. Search for tracks
+## 6. Comments
 
 ## 7. Production README
+
+
+## Bonus features
+
+### Likes
+
+### Follows
+
+### Reposts
+
+### Playlists
