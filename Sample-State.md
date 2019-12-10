@@ -85,7 +85,9 @@
       track_id: 1,
       paused: false,
       timeElapsed: 400
-    } 
+    },
+    songEditModal: true/false,
+    sessionModal: true/false
   },
   errors: {
     login: ["Incorrect username/password combination"],
