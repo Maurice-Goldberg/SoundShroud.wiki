@@ -86,8 +86,7 @@
       paused: false,
       timeElapsed: 400
     },
-    songEditModal: true/false,
-    sessionModal: true/false
+    modal: null
   },
   errors: {
     login: ["Incorrect username/password combination"],
