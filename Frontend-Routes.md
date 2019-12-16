@@ -26,9 +26,11 @@
   - CommentIndex
     - CommentIndexItem
   - CommentForm
-- /tracks/:trackId/edit
-  - TrackForm (modal)
 - /logout
+
+## Modals:
+- Session form (sign-in, sign-out)
+- Edit form
 
 ## Bonus Routes
 - /discover
