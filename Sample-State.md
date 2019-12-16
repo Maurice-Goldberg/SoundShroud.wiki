@@ -39,7 +39,7 @@
         private: false,
         title: "Lucid Dreams",
         filename: "lucid_dreams.wav",
-        description: "The viral rap hit about heartbreak."
+        description: "The viral rap hit about heartbreak.",
         authorId: 1,
         commentIds: []
       },
@@ -57,7 +57,7 @@
         private: false,
         title: "Painted Memory",
         filename: "painted_memory.wav",
-        description: "The viral indie-rock track taking Spotify playlists by storm."
+        description: "The viral indie-rock track taking Spotify playlists by storm.",
         authorId: 3,
         commentIds: []
       }
