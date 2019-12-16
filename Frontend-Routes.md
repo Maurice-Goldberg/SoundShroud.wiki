@@ -8,10 +8,6 @@
 ## Routes
 - /
   - Splash
-- /signin (modal)
-  - SessionForm
-- /signup (modal)
-  - SessionForm
 - /discover
   - TrackIndex
     - TrackIndexItem
