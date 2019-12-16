@@ -30,6 +30,7 @@
         private: false,
         title: "Hear Me Calling",
         filename: "hear_me_calling.wav",
+        description: "This is a song about calling your loved ones.",
         authorId: 1,
         commentIds: [2]
       },
@@ -38,6 +39,7 @@
         private: false,
         title: "Lucid Dreams",
         filename: "lucid_dreams.wav",
+        description: "The viral rap hit about heartbreak."
         authorId: 1,
         commentIds: []
       },
@@ -46,6 +48,7 @@
         private: true,
         title: "Dark Cartoon",
         filename: "dark_cartoon_mix1.wav",
+        description: "A chill indie-pop anthem about darkness and light.",
         authorId: 2,
         commentIds: [3]
       },
@@ -54,6 +57,7 @@
         private: false,
         title: "Painted Memory",
         filename: "painted_memory.wav",
+        description: "The viral indie-rock track taking Spotify playlists by storm."
         authorId: 3,
         commentIds: []
       }
