@@ -19,8 +19,8 @@
         - CommentIndexItem
   - TrackIndex
     - TrackIndexItem
-- /tracks/new
-  - TrackForm (modal)
+- /upload
+  - TrackForm
 - /tracks/:trackId
   - TrackShow
   - CommentIndex
@@ -28,6 +28,7 @@
   - CommentForm
 - /tracks/:trackId/edit
   - TrackForm (modal)
+- /logout
 
 ## Bonus Routes
 - /discover
