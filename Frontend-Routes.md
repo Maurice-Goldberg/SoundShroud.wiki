@@ -8,7 +8,7 @@
 ## Routes
 - /
   - Splash
-- /discover (just show some randomly chosen tracks for now)
+- /discover (just show some arbitrarily chosen tracks for now)
   - TrackIndex
     - TrackIndexItem
 - /users/:userId
