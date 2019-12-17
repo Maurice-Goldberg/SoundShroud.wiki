@@ -16,8 +16,7 @@ SoundShroud is a dark mode clone of the popular online audio distribution platfo
 
 * Read:
   * Track is displayed on track's show page
-  * Tracks are displayed on index page
-  * Tracks are displayed on profile pages
+  * Tracks are displayed on discover page
 
 * Update:
   * User can edit track information
@@ -46,6 +45,7 @@ SoundShroud is a dark mode clone of the popular online audio distribution platfo
 ## 5. Profile page (1 day)
 * User bio
 * User profile picture
+* Displays all tracks uploaded by user
 * Icons linking to social media
 * Bonus features:
   * Ability to follow other user's from their profile page
